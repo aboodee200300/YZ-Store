@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141414"/><stop offset="1" stop-color="#080b08"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#e50914" stop-opacity=".08"/><stop offset=".55" stop-color="#e50914" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+ <radialGradient id="orb"><stop offset="0" stop-color="#e50914" stop-opacity=".32"/><stop offset="1" stop-color="#e50914" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="1200" height="760" rx="54" fill="url(#bg)"/>
+<circle cx="1020" cy="100" r="260" fill="url(#orb)" filter="url(#blur)"/>
+<circle cx="160" cy="650" r="220" fill="url(#orb)" opacity=".55" filter="url(#blur)"/>
+<path d="M0 610 C250 470 430 720 690 560 S1020 500 1200 600 V760 H0Z" fill="url(#shine)"/>
+<rect x="26" y="26" width="1148" height="708" rx="42" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="2"/>
+<text x="70" y="105" fill="#e50914" font-family="Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="1">NETFLIX</text>
+<text x="70" y="145" fill="#aeb8af" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">SUBSCRIPTION</text>
+<text x="70" y="330" fill="#f7faf5" font-family="Arial, sans-serif" font-size="68" font-weight="900">NETFLIX</text>
+<text x="70" y="390" fill="#9da89e" font-family="Arial, sans-serif" font-size="24">Digital code • Instant delivery</text>
+<text x="70" y="585" fill="#f4f8f2" font-family="Arial, sans-serif" font-size="72" font-weight="900">$3</text>
+<rect x="880" y="70" width="220" height="62" rx="18" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".12"/>
+<text x="990" y="110" text-anchor="middle" fill="#f4f8f2" font-family="Arial, sans-serif" font-size="19" font-weight="800">YZ STORE</text>
+<text x="70" y="682" fill="#7f8b81" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">INSTANT DIGITAL DELIVERY • USD</text>
+</svg>
